@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cash Flow Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Cash Flow Dashboard</h1>
+
+        <div class="form-section">
+
+            <input type="number" id="salary" placeholder="Enter Salary">
+
+            <input type="text" id="expenseName" placeholder="Expense Name">
+
+            <input type="number" id="expenseAmount" placeholder="Expense Amount">
+
+            <button id="addBtn">Add Expense</button>
+
+            <p id="errorMsg"></p>
+
+        </div>
+
+        <div class="summary">
+
+            <h3>Total Salary: ₹<span id="salaryValue">0</span></h3>
+
+            <h3>Total Expenses: ₹<span id="expenseValue">0</span></h3>
+
+            <h3>Remaining Balance: ₹<span id="balanceValue">0</span></h3>
+
+        </div>
+
+        <canvas id="expenseChart"></canvas>
+
+        <h2>Expense List</h2>
+
+        <ul id="expenseList"></ul>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
